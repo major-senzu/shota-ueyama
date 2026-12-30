@@ -34,6 +34,14 @@
   function enhanceDrawer() {
     var drawer = document.querySelector('.drawer');
     if (!drawer) return;
+    var goal = drawer.querySelector('a.nav-link[href$="goal/"]');
+    if (goal && !drawer.querySelector('a[href$="vision/"]')) {
+      var vision = document.createElement('a');
+      vision.className = 'nav-link';
+      vision.href = new URL('../vision/', goal.href).href;
+      vision.textContent = 'vision';
+      goal.insertAdjacentElement('afterend', vision);
+    }
     var current = normalizedPath();
 
     drawer.querySelectorAll('.nav-link').forEach(function (a) {
