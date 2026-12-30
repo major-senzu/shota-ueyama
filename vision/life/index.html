@@ -47,8 +47,41 @@ body{background:#f9f8f4;font-size:16px}main{max-width:1050px;padding-top:0}.old-
 body{padding-bottom:0!important}main{padding-bottom:48px}
 #analysis{margin-top:28px}#analysis h1{font-size:23px;margin:0 0 18px}
 html{scroll-padding-top:84px}main nav[aria-label="目次"]{top:84px}
-@media(max-width:660px){.switch{gap:0;display:grid;grid-template-columns:1.34fr 1fr 1fr;padding:0 6px;margin-top:0}.switch a{display:grid;place-items:center;text-align:center;font-size:13px;padding:8px 0}.switch a:first-child{font-size:0}.switch a:first-child:before{content:'理想の社会像';font-size:13px}#analysis{margin-top:20px}#analysis h1{font-size:20px}.example table{table-layout:fixed;overflow-wrap:anywhere}}
+@media(max-width:660px){.switch{gap:0;display:grid;grid-template-columns:repeat(4,1fr);padding:0 6px;margin-top:0}.switch a{display:grid;place-items:center;text-align:center;font-size:13px;padding:8px 0}.switch a:first-child{font-size:0}.switch a:first-child:before{content:'理想の社会像';font-size:13px}#analysis{margin-top:20px}#analysis h1{font-size:20px}.example table{table-layout:fixed;overflow-wrap:anywhere}}
 @media print{body{padding:0!important}.switch,.drawer,.drawer-overlay,.topbar{display:none!important}}
+</style><style>@media(max-width:390px){.switch a,.switch a:first-child:before{font-size:11px}}</style><style>
+.viz{color:#172f47;font-size:15px;line-height:1.75;margin:0 0 38px}
+.viz h2{display:flex;gap:12px;align-items:center;font-size:19px;margin:32px 0 16px}
+.viz h2 b{background:#172f47;border-radius:6px;color:white;font-size:13px;padding:1px 9px}
+.viz p{margin:12px 0;color:#455f75;font-size:14px}
+.viz .quad{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;text-align:center}
+.quad div{border:1px solid #ccd9e4;border-radius:10px;overflow:hidden;background:white;padding-bottom:12px}
+.quad strong{display:block;background:#172f47;color:white;padding:10px 0;margin-bottom:12px}
+.quad .focus strong,.steps strong{background:#20599b}
+.quad .focus{background:#e4eefb;border-color:#20599b}
+.viz table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:18px 0 0;background:white;border-radius:10px;overflow:hidden}
+.viz th,.viz td{text-align:center;vertical-align:middle;font-size:14px;padding:13px 6px;border:1px solid #f4f6f8;line-height:1.65}
+.viz th{color:#06695f}.viz thead th{background:#dcf2ec}
+.viz tbody tr:nth-child(even){background:#f1f6f7}
+.viz .mind{background:#e4eefb}.viz .move{background:#dcf2ec}
+.viz .soc th{color:#875218}.viz .soc thead th{background:#fff1d9}.viz .soc tbody tr:nth-child(even){background:#fff8eb}
+.viz .mk thead th{background:#172f47;color:white}
+.viz .w,.viz .e{display:inline-block;border-radius:5px;padding:2px 8px}
+.viz .water>*,.viz .w,.viz td.water{background:#d7eafd;color:#194c88;font-weight:bold}
+.viz .power>*,.viz .e,.viz td.power{background:#ffebc1;color:#805015;font-weight:bold}
+.viz a{color:#165a96;text-decoration:underline}
+.viz .compact{display:none}
+@media screen and (max-width:740px){
+.viz .quad{grid-template-columns:repeat(2,1fr);font-size:13px}
+.viz h2{font-size:17px}.viz table{display:none}
+.viz .compact{display:block}.compact h3{margin:22px 0 6px;font-size:16px}
+.compact details{background:white;border-radius:9px;margin:6px 0;overflow:hidden}
+.compact summary{cursor:pointer;color:#06695f;background:#dcf2ec;font-weight:bold;padding:9px 12px}
+.compact.soc summary{color:#875218;background:#fff1d9}
+.compact dl{display:grid;grid-template-columns:40% 60%;margin:0}
+.compact dt,.compact dd{margin:0;padding:9px;font-size:13px;border-bottom:1px solid #eff3f6}
+.compact dt{font-weight:bold}.compact .water,.compact .power{padding:8px}
+}
 </style></head><body>
 
   <header class="topbar">
@@ -81,12 +114,12 @@ html{scroll-padding-top:84px}main nav[aria-label="目次"]{top:84px}
     <a href="../../shoshi-hyakka/" class="nav-link">諸子百家</a>
   </aside>
 
-  <div class="switch" role="navigation" aria-label="生命と尊厳の保障"><a href="../">理想の社会像と私の関与方法</a><a href="../life/" aria-current="page">生命保障分析</a><a href="../dignity/">尊厳保障分析</a></div><main><section id="analysis"><h1>生命保障分析</h1>
-<div class="overview" role="group" aria-label="生命維持に必要な機能から供給能力を拡張する手段まで"><div class="layer"><h3>生命維持に必要な機能</h3><div class="items" style="--n:4"><span>物理環境の維持</span><span>必要物質の摂取</span><span>不要物質の排出</span><span>休息・回復</span></div></div><div class="down" aria-hidden="true">↓</div><div class="layer"><h3>直接必要な財・サービス</h3><div class="items" style="--n:6"><span>空気</span><span>水</span><span>食料</span><span>衣服</span><span>住居</span><span>衛生設備</span></div></div><div class="down" aria-hidden="true">↓</div><div class="layer"><h3>生産・供給を支える基盤資源</h3><div class="items" style="--n:5"><span>土地</span><span>エネルギー</span><span>水資源</span><span>鉱物資源</span><span>生物資源</span></div></div><div class="down" aria-hidden="true">↓</div><div class="layer"><h3>生産・流通を支える社会インフラ</h3><div class="items infra" style="--n:3"><span>交通・物流<small>道路・鉄道・海運・航空</small></span><span>エネルギー<small>発電・送配電</small></span><span>水道<small>上下水道</small></span><span>情報通信<small>通信網・インターネット</small></span><span>金融<small>決済・融資・保険</small></span><span>商流<small>貿易・商社・市場</small></span></div></div><div class="down" aria-hidden="true">↓</div><div class="layer"><h3>生産・供給能力を拡張する手段</h3><div class="items" style="--n:3"><span>AI</span><span>ロボティクス</span><span>その他科学技術</span></div></div></div><h3 class="detailTitle">生命の保障の構造ツリー</h3>
-<header><nav aria-label="表示内容"><button aria-pressed="true">定義</button><button aria-pressed="false">分析の問い</button></nav><button id="depth">すべて展開</button></header>
+  <div class="switch" role="navigation" aria-label="生命と尊厳の保障"><a href="../">理想の社会像と私の関与方法</a><a href="../life/" aria-current="page">生命保障分析</a><a href="../dignity/">尊厳保障分析</a><a href="../market/">市場マップ</a></div><main><section id="analysis"><h1>生命保障分析</h1>
+<div class="viz"><h2><b>01</b>生命維持に必要な4つの機能</h2><p>直接必要な財・サービス・条件の例</p><div class="quad "><div class=""><strong>物理環境の維持</strong>住居・衣服・冷暖房</div><div class="focus"><strong>必要物質の摂取</strong>空気・水・食料</div><div class=""><strong>不要物質の排出</strong>トイレ・換気設備</div><div class=""><strong>休息・回復</strong>寝具・休息空間・時間</div></div><h2><b>02</b>米が人の栄養になるまでの4工程</h2><div class="quad steps"><div class=""><strong>確保</strong>稲を育てて収穫する</div><div class=""><strong>変換</strong>もみを白米にする</div><div class=""><strong>分配</strong>白米を家庭に届ける</div><div class=""><strong>利用</strong>炊いて食べる</div></div><h2><b>03</b>各工程を成立させる条件</h2><table class="" aria-label="物理的な実現条件"><thead><tr><th scope="col">物理的な実現条件</th><th scope="col">確保</th><th scope="col">変換</th><th scope="col">分配</th><th scope="col">利用</th></tr></thead><tbody><tr class=""><th scope="row">空間</th><td class="">水田</td><td class="">精米所</td><td class="">倉庫・道路・店舗</td><td class="">台所・食卓</td></tr><tr class=""><th scope="row">変換対象（原材料等）</th><td class="">種もみ・水・肥料</td><td class="">収穫したもみ</td><td class="">袋詰めした白米</td><td class="">白米・炊飯用の水</td></tr><tr class=""><th scope="row">エネルギー</th><td class="">太陽光・農機の燃料</td><td class="">精米機の電力</td><td class="">トラックの燃料</td><td class="">炊飯器の電力</td></tr><tr class="mind"><th scope="row">変換能力・知的</th><td class="">収穫時期を見極める</td><td class="">米粒の色を判別する</td><td class="">配送先を読み取る</td><td class="">水加減を決める</td></tr><tr class="move"><th scope="row">変換能力・動的</th><td class="">稲を刈り取る</td><td class="">不良粒を取り除く</td><td class="">米袋を仕分ける</td><td class="">米を研ぐ</td></tr></tbody></table><div class="compact "><h3>物理的な実現条件</h3><details open><summary>確保</summary><dl><dt>空間</dt><dd class="">水田</dd><dt>変換対象（原材料等）</dt><dd class="">種もみ・水・肥料</dd><dt>エネルギー</dt><dd class="">太陽光・農機の燃料</dd><dt>変換能力・知的</dt><dd class="">収穫時期を見極める</dd><dt>変換能力・動的</dt><dd class="">稲を刈り取る</dd></dl></details><details><summary>変換</summary><dl><dt>空間</dt><dd class="">精米所</dd><dt>変換対象（原材料等）</dt><dd class="">収穫したもみ</dd><dt>エネルギー</dt><dd class="">精米機の電力</dd><dt>変換能力・知的</dt><dd class="">米粒の色を判別する</dd><dt>変換能力・動的</dt><dd class="">不良粒を取り除く</dd></dl></details><details><summary>分配</summary><dl><dt>空間</dt><dd class="">倉庫・道路・店舗</dd><dt>変換対象（原材料等）</dt><dd class="">袋詰めした白米</dd><dt>エネルギー</dt><dd class="">トラックの燃料</dd><dt>変換能力・知的</dt><dd class="">配送先を読み取る</dd><dt>変換能力・動的</dt><dd class="">米袋を仕分ける</dd></dl></details><details><summary>利用</summary><dl><dt>空間</dt><dd class="">台所・食卓</dd><dt>変換対象（原材料等）</dt><dd class="">白米・炊飯用の水</dd><dt>エネルギー</dt><dd class="">炊飯器の電力</dd><dt>変換能力・知的</dt><dd class="">水加減を決める</dd><dt>変換能力・動的</dt><dd class="">米を研ぐ</dd></dl></details></div><p>「変換」は供給する財を作る工程。「変換能力」は、4工程すべてで使う力。</p>
+<p><b>知的</b>　認識・判断・計画を担う。AIが米袋のラベルを読み取り、仕分け先を決める。<br><b>動的</b>　対象に物理的に働きかける。ロボットアームが米袋を指定の棚へ移す。</p><table class="soc" aria-label="社会的な実現条件"><thead><tr><th scope="col">社会的な実現条件</th><th scope="col">確保</th><th scope="col">変換</th><th scope="col">分配</th><th scope="col">利用</th></tr></thead><tbody><tr class=""><th scope="row">認識</th><td class="">農家と地主が空き農地を確認する</td><td class="">農家と精米所が希望量と空き枠を確認</td><td class="">小売店と卸が注文量と在庫を確認</td><td class="">家族と介助者が本人の希望を聞く</td></tr><tr class=""><th scope="row">意思決定</th><td class="">農家と地主が賃料と期間を決める</td><td class="">農家と精米所が数量と納期を決める</td><td class="">小売店と卸が納品量と日時を決める</td><td class="">本人と支援者が介助の方法を決める</td></tr><tr class=""><th scope="row">実行</th><td class="">地主が農地を貸し、農家が賃料を払う</td><td class="">農家がもみを預け、精米所が白米を渡す</td><td class="">卸が納品し、小売店が受け取る</td><td class="">支援者が本人の希望に沿って食事を介助する</td></tr></tbody></table><div class="compact soc"><h3>社会的な実現条件</h3><details open><summary>確保</summary><dl><dt>認識</dt><dd class="">農家と地主が空き農地を確認する</dd><dt>意思決定</dt><dd class="">農家と地主が賃料と期間を決める</dd><dt>実行</dt><dd class="">地主が農地を貸し、農家が賃料を払う</dd></dl></details><details><summary>変換</summary><dl><dt>認識</dt><dd class="">農家と精米所が希望量と空き枠を確認</dd><dt>意思決定</dt><dd class="">農家と精米所が数量と納期を決める</dd><dt>実行</dt><dd class="">農家がもみを預け、精米所が白米を渡す</dd></dl></details><details><summary>分配</summary><dl><dt>認識</dt><dd class="">小売店と卸が注文量と在庫を確認</dd><dt>意思決定</dt><dd class="">小売店と卸が納品量と日時を決める</dd><dt>実行</dt><dd class="">卸が納品し、小売店が受け取る</dd></dl></details><details><summary>利用</summary><dl><dt>認識</dt><dd class="">家族と介助者が本人の希望を聞く</dd><dt>意思決定</dt><dd class="">本人と支援者が介助の方法を決める</dd><dt>実行</dt><dd class="">支援者が本人の希望に沿って食事を介助する</dd></dl></details></div><p>各工程で、関係者が何を把握し、誰が何を決め、どう行動に移すかを追う。</p><a href="../market/">各工程を支える市場を見る →</a></div><header><nav aria-label="表示内容"><button aria-pressed="true">定義</button><button aria-pressed="false">分析の問い</button></nav><button id="depth">すべて展開</button></header>
 <div class="goal"><small>最終目標</small>全人類の生命と尊厳が保障された世界</div>
 <ul id="tree"></ul>
-<div class="process"><h3>資源のどこに課題があるか</h3><dl><dt>確保</dt><dd>必要な量と質を確保できるか。</dd><dt>分配</dt><dd>必要な人に、必要なときに届くか。</dd><dt>利用</dt><dd>届いた資源を生命の維持に役立てられるか。</dd></dl></div>
+<div class="process"><h3>資源のどこに課題があるか</h3><dl><dt>確保</dt><dd>必要な量と質を確保できるか。</dd><dt>変換</dt><dd>目的に適した状態に変えられるか。</dd><dt>分配</dt><dd>必要な人に、必要なときに届くか。</dd><dt>利用</dt><dd>届いた資源を生命の維持に役立てられるか。</dd></dl></div>
 <details class="example" open><summary>分析例　資源の分配を掘り下げる</summary>
 <p>食料の在庫があるのに、ある地域の家庭に届かないとする。どこで流れが止まるのかを追う。</p>
 <table><thead><tr><th>調べる段階</th><th>原因の仮説</th><th>確かめる指標</th></tr></thead><tbody>
@@ -100,7 +133,7 @@ html{scroll-padding-top:84px}main nav[aria-label="目次"]{top:84px}
 </details></section></main><script>
 const data=[
 ['生命の保障','','',[
-['生命維持条件の充足','生きるために必要な資源を確保し、分配し、利用できる。','なぜ、生きるために必要な資源が満たされないのか。',[
+['生命維持条件の充足','生きるために必要な資源を確保し、必要に応じて変換し、分配し、利用できる。','なぜ、生きるために必要な資源が満たされないのか。',[
 ["生存可能な物理環境", "温度・湿度・気圧", "どの環境条件が生存を脅かしているか。", [["住居", "気候や風雨から身を守る", "土地、建材、建設費のどれが住居の確保を妨げているか。", [["供給に必要な資源の例", "宅地、木材・石材、鉄鋼、建設用エネルギー", "宅地、木材・石材、鉄鋼、建設用エネルギー"]]], ["衣服", "寒暖に合わせて体温を保つ", "気候に合った衣服を入手できるか。", [["供給に必要な資源の例", "綿花・羊毛・合成繊維、水、加工用エネルギー", "綿花・羊毛・合成繊維、水、加工用エネルギー"]]], ["冷暖房・除湿設備", "室温や湿度を調整する", "設備がないのか、運転に必要な電力や燃料が足りないのか。", [["供給に必要な資源の例", "銅・アルミ、冷媒、電力・燃料", "銅・アルミ、冷媒、電力・燃料"]]], ["気圧を保つ設備", "高高度などで適切な気圧を保つ", "気圧の調整が必要な場所で設備を維持できるか。", [["供給に必要な資源の例", "気密材、金属、圧縮用の電力", "気密材、金属、圧縮用の電力"]]]]], ["必要物質の摂取", "酸素・水分・栄養素", "何を十分に摂取できていないか。", [["呼吸に適した空気", "酸素を取り込む", "屋内に十分な外気を取り入れられるか。", [["供給に必要な資源の例", "外気、機械換気に使う電力・フィルター", "外気、機械換気に使う電力・フィルター"]]], ["飲料水", "安全に水分を補う", "水源、浄水、給水のどこに制約があるか。", [["供給に必要な資源の例", "水源、浄水用のろ材、配管材、送水用の電力", "水源、浄水用のろ材、配管材、送水用の電力"]]], ["食料", "栄養とエネルギーを得る", "生産、流通、購入、調理のどこで不足が起きるか。", [["供給に必要な資源の例", "農地、水、種子、肥料、農機や輸送用の燃料", "農地、水、種子、肥料、農機や輸送用の燃料"]]]]], ["不要物質の排出", "二酸化炭素・排泄物", "排出したものを生活環境から安全に取り除けるか。", [["換気できる空間", "呼気中の二酸化炭素を屋外へ逃がす", "室内の空気が十分に入れ替わるか。", [["供給に必要な資源の例", "外気、開口部の建材、機械換気に使う電力", "外気、開口部の建材、機械換気に使う電力"]]], ["トイレ・し尿処理設備", "排泄物を衛生的に処理する", "トイレの設置と排泄物の処理のどちらに課題があるか。", [["供給に必要な資源の例", "設置用地、配管材、水洗用の水、処理用の電力", "設置用地、配管材、水洗用の水、処理用の電力"]]]]], ["身体の休息・回復", "睡眠・休息", "休める場所と時間の両方があるか。", [["安心して眠れる場所", "光・音・寒暖の影響を抑える", "住居の中で安定して眠れる環境を確保できるか。", [["供給に必要な資源の例", "居住用地、遮光材・遮音材、寝具用の繊維", "居住用地、遮光材・遮音材、寝具用の繊維"]]], ["休息時間", "仕事やケアを離れて休む", "休めない理由は人手不足か、勤務やケアの分担か。", [["供給に必要な資源の例", "交代要員、家事・育児・介護を支える人手", "交代要員、家事・育児・介護を支える人手"]]]]]]],
 ['生命に対する脅威からの保護','生命を脅かす人為的・非人為的な要因から守られる。','なぜ、生命を脅かす要因を防げないのか。',[
 ['人為的脅威からの保護','戦争や暴力などから生命が守られる。','戦争や暴力が起きるのはなぜか。人々を守る上で何が障害になるのか。'],
