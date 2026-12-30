@@ -43,6 +43,7 @@ tbody th{background:#f3f6f8}tbody tr+tr>*{border-top:1px solid var(--line)}
 td:last-child{background:var(--mint);color:#075a51;font-weight:700}
 td b{font-size:17px;margin-right:5px}
 .note{font-size:14px;color:var(--muted);margin-top:12px}
+#business table{margin:14px 0}#business th:first-child{width:9em}#business td{background:white;color:var(--ink);font-weight:400}
 .candidates{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:14px}
 .candidates span{padding:3px 18px;background:var(--mint);border-radius:6px;font-weight:700;color:var(--green)}
 .formula{background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;font-size:15px;font-weight:bold;padding:20px 10px;border-radius:8px;margin:10px 0 14px}
@@ -142,13 +143,16 @@ html{scroll-padding-top:84px}main nav[aria-label="目次"]{top:84px}
 </section>
 <section id="business">
 <h3><span>05</span>事業領域の選定</h3>
-<p>人類の生命の保障への貢献を最大化する。そのために、事業を拡大し、より多くの人に価値を届け続ける。</p>
-<div class="formula"><span>期待貢献度</span><i>＝</i><span>1人あたりの改善度</span><i>×</i><span>貢献できる人数</span><i>×</i><span>実現確率</span></div>
-<dl>
-<div><dt>① 社会的意義</dt><dd>その課題を解決すると、一人ひとりの生命に対する脅威や、生活に必要な資源の不足をどれだけ減らせるか。</dd></div>
-<div><dt>② 事業性</dt><dd>市場の将来性と収益性を踏まえ、どれだけ多くの人に価値を届け続けられるか。</dd></div>
-<div><dt>③ 実現可能性</dt><dd>自分たちが新規参入し、競争優位性を築けるか。</dd></div>
-</dl>
+<p>人類の生命保証への貢献期待値が最大の事業を選ぶ。</p>
+<table aria-label="事業領域の評価軸">
+<thead><tr><th scope="col">評価軸</th><th scope="col">問い</th></tr></thead>
+<tbody>
+<tr><th scope="row">① 社会的意義</th><td>一人ひとりの生命への脅威や、必要な資源の不足をどれだけ減らせるか。</td></tr>
+<tr><th scope="row">② 事業性</th><td>市場の将来性と収益性を踏まえ、どれだけ多くの人に価値を届け続けられるか。</td></tr>
+<tr><th scope="row">③ 実現可能性</th><td>自分たちが新規参入し、競争優位性を築けるか。</td></tr>
+</tbody>
+</table>
+<div class="formula"><span>貢献期待値</span><i>＝</i><span>1人あたりの改善度</span><i>×</i><span>貢献できる人数</span><i>×</i><span>実現確率</span></div>
 <div class="candidates"><b>現時点の探索候補</b><span>電力</span><span>水</span></div>
 </section>
 <section id="company">
